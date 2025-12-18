@@ -6,4 +6,4 @@ Welcome to the Alpaca Fighters wiki!
 
 ・[Devlog 3](https://github.com/meic3/MeiTylerFinal/wiki/Devlog:-12-1-%E2%80%90-11-10)
 
-・[Devlog 3](https://github.com/meic3/MeiTylerFinal/wiki/Devlog-4)
+・[Devlog 4](https://github.com/meic3/MeiTylerFinal/wiki/Devlog-4)
